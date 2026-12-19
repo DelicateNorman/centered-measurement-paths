@@ -1,0 +1,67 @@
+python3 -B interval.py
+fixed k 3 2 -0.016112
+fixed k 4 5 0.058383
+fixed k 5 5 0.103891
+fixed k 6 5 0.723524
+fixed k 7 6 0.137667
+fixed k 8 6 0.482631
+fixed k 9 7 0.133217
+fixed k 10 7 0.445715
+fixed k 11 7 0.955685
+fixed k 12 9 0.741656
+fixed k 13 10 0.59397
+fixed k 14 10 0.963675
+fixed k 15 11 0.760082
+fixed k 16 12 0.602473
+fixed k 17 12 0.838476
+fixed k 18 13 0.808657
+fixed k 19 14 0.911845
+fixed k 20 16 0.898039
+fixed k 21 17 0.93938
+fixed k 22 19 0.960326
+fixed k 23 21 0.939521
+fixed k 24 23 0.852057
+fixed k 25 24 0.868281
+fixed k 26 25 0.88047
+fixed k 27 27 0.960687
+fixed k 28 32 0.954027
+fixed k 29 36 0.956761
+fixed k 30 40 0.947573
+fixed k 31 44 0.930225
+fixed k 32 47 0.952792
+fixed k 33 51 0.925687
+fixed k 34 61 0.969341
+fixed k 35 77 0.969431
+fixed k 36 86 0.966549
+fixed k 37 94 0.967744
+fixed k 38 131 0.969298
+fixed k 39 164 0.96951
+fixed k 40 257 0.969131
+fixed k 41 573 0.969971
+fixed n 3 3 0.0
+fixed n 4 5 0.048228
+fixed n 5 9 0.835958
+rays 42 cells 2023 triangle 630
+
+python3 -B verify.py cover.json
+rays 42 cells 2023 finite pairs 630
+all pivots verified; maximum upper ratio, rounded up to ppm: 969929
+
+python3 -B controls.py
+rejected: ray list
+rejected: gap
+rejected: uncovered endpoint
+rejected: eigenvalue
+rejected: eigenvalue
+rejected: domain
+rejected: nonpositive lower minor
+rejected: strict pivot
+7 mutations and 1 out-of-range control rejected
+
+python3 -B direct.py
+4 3 2 strings 81 max discrepancy 3.23e-16 anchor 0.78422 0.68585
+5 4 1 strings 1024 max discrepancy 1.66e-15 anchor 1.30927 1.27921
+5 3 2 strings 243 max discrepancy 8.05e-16 anchor 1.10141 0.93516
+4 5 1 strings 625 max discrepancy 1.47e-15 anchor 0.50027 0.4953
+5 2 2 strings 32 max discrepancy 4.02e-16 anchor 1.05742 0
+6 3 1 strings 729 max discrepancy 1.6e-15 anchor 1.25893 0.94899
